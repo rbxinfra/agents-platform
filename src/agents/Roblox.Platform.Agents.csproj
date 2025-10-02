@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  
+    <ItemGroup>
+        <PackageReference Include="Roblox.Mssql" Version="1.2.4" />
+        <PackageReference Include="Roblox.Entities.Mssql" Version="1.2.4" />
+        <PackageReference Include="Roblox.Data" Version="1.2.4" />
+        <PackageReference Include="Roblox.Entities" Version="1.2.4" />
+    </ItemGroup>
+  
+    <PropertyGroup>
+        <Description>Core platform assembly based around agent identity</Description>
+
+        <Version>1.2.4</Version>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <!-- Allow internals visible to $(AssemblyName).Creators -->
+      <AssemblyAttribute Include="System.Runtime.CompilerServices.InternalsVisibleToAttribute">
+        <_Parameter1>$(AssemblyName).Creators</_Parameter1>
+      </AssemblyAttribute>
+    </ItemGroup>
+  
+  </Project>
+  

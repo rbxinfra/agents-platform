@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <ItemGroup>
+      <ProjectReference Include="..\agents\Roblox.Platform.Agents.csproj" />
+    </ItemGroup>
+  
+    <PropertyGroup>
+      <Description>Core platform assembly based around agent identity but on target of creators
+
+        This is a separate assembly because it CreatorRef depends on Platform.Membership.Entities.User and Platform.Groups.Entities.Group, which would create a circular dependency</Description>
+        
+        <Version>1.2.4</Version>
+    </PropertyGroup>
+  
+  </Project>
+  
